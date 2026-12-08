@@ -3,7 +3,7 @@
   "$id": "https://prebid.org/schemas/pbs/smartadserver.json",
   "title": "Smartadserver bidder params (Prebid Server)",
   "description": "A schema which validates params accepted by the Smartadserver adapter",
-  "x-source-url": "https://github.com/prebid/prebid-server/blob/d7f8515b86258688304b0d9b6668c6a0e258bc9e/static/bidder-params/smartadserver.json",
+  "x-source-url": "https://github.com/prebid/prebid-server/blob/4b3fd2ac66fba8cbc751efce33034c9bac19e560/static/bidder-params/smartadserver.json",
   "type": "object",
   "properties": {
     "siteId": {
@@ -25,6 +25,10 @@
       "type": "integer",
       "description": "The network id.",
       "minimum": 1
+    },
+    "placementuuid": {
+      "type": "string",
+      "description": "The placement UUID (new inventory structure). Preferred over siteId/pageId/formatId; forwarded to Equativ as plcmtuuid."
     }
   },
   "dependencies": {
